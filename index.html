@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d35">
+  <title>Happy Birthday, Haiyfa! 💜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="space-bg" aria-hidden="true">
+    <div class="nebula nebula-one"></div>
+    <div class="nebula nebula-two"></div>
+    <div class="moon"></div>
+    <div id="stars"></div>
+    <div id="floating-hearts"></div>
+  </div>
+
+  <button class="music-button" id="musicButton" type="button" aria-label="Putar musik">
+    <span id="musicIcon">♫</span><span id="musicLabel">Musik</span>
+  </button>
+  <audio id="birthdayMusic" src="music.mp3" loop preload="none"></audio>
+
+  <main class="main-wrap">
+    <section class="intro glass" id="intro">
+      <div class="eyebrow">A LITTLE UNIVERSE MADE FOR YOU</div>
+      <div class="planet-icon" aria-hidden="true">🪐</div>
+      <h1>Something magical<br><span>is waiting for you</span></h1>
+      <p class="intro-copy">Ada satu semesta kecil yang ingin menyampaikan sesuatu untuk seseorang yang istimewa.</p>
+      <button class="primary-button" id="startButton" type="button">Buka kejutan <span>✦</span></button>
+      <div class="tiny-note">made with love, just for you</div>
+    </section>
+
+    <section class="birthday glass hidden" id="birthday">
+      <div class="eyebrow">TODAY, THE UNIVERSE CELEBRATES YOU</div>
+      <div class="orbit" aria-hidden="true">
+        <span class="orbit-planet">🪐</span>
+        <span class="orbit-star">✦</span>
+      </div>
+      <p class="small-heading">A special day for</p>
+      <h1 class="name-title">Haiyfa<span>♡</span></h1>
+      <h2>Happy Birthday!</h2>
+      <p class="birthday-lead">Semoga hari ini seindah bintang-bintang di langit malam.</p>
+
+      <div class="cake-scene" aria-label="Ilustrasi kue ulang tahun">
+        <div class="cake-candle">
+          <div class="flame" id="flame"></div>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+      </div>
+
+      <button class="secondary-button" id="blowButton" type="button">Tiup lilinnya ✨</button>
+      <p class="wish-note hidden" id="wishNote">Semoga semua doa baik menemukan jalan menuju kamu. 💜</p>
+
+      <div class="divider"><span>✦</span></div>
+
+      <button class="letter-card" id="letterButton" type="button" aria-expanded="false">
+        <span class="letter-icon">💌</span>
+        <span><strong>A letter for you</strong><small>Ada pesan kecil di dalamnya...</small></span>
+        <span class="letter-arrow">＋</span>
+      </button>
+      <article class="letter-content hidden" id="letterContent">
+        <h3>Untuk Haiyfa, 💜</h3>
+        <p>Selamat ulang tahun! Hari ini adalah hari spesial karena seseorang seistimewa kamu bertambah usia.</p>
+        <p>Semoga setiap langkahmu dipenuhi hal-hal baik, semoga impianmu satu per satu menjadi nyata, dan semoga kamu selalu punya alasan untuk tersenyum.</p>
+        <p>Terima kasih sudah menjadi bagian dari cerita yang indah. Jangan lupa untuk selalu menyayangi diri sendiri, beristirahat saat lelah, dan terus percaya bahwa banyak hal baik menunggumu di depan.</p>
+        <p class="letter-sign">With lots of love, <span>♡</span></p>
+      </article>
+
+      <button class="surprise-button" id="surpriseButton" type="button">Kejutan terakhir 🎁</button>
+      <p class="surprise-message hidden" id="surpriseMessage">Kalau bintang bisa dihitung, semoga bahagiamu tetap lebih banyak dari semuanya. Happy birthday, Haiyfa! 🌙💜</p>
+      <p class="footer-note">you are someone's favorite star ✦</p>
+    </section>
+  </main>
+
+  <div class="toast hidden" id="toast" role="status">Make a wish! ✨</div>
+  <script src="script.js"></script>
+</body>
+</html>
